@@ -186,8 +186,8 @@ This APK can be directly shared with recruiters or hiring managers.
 
 ## 👨‍💻 Author
 
-**Himanshu Thakor**  
-Flutter Developer
+**Gayatri Raval**  
+Gayatri Raval
 
 ---
 
@@ -196,6 +196,4 @@ Flutter Developer
 TaskFlow is a structured, job-ready Flutter application that demonstrates the ability to design, develop, and deliver a functional mobile app with proper development practices.
 
 It reflects clean architecture thinking, UI awareness, and practical Flutter knowledge suitable for production-level applications.
-"# TaskFlow" 
-# TaskFlow 
-# TaskFlow 
+# TaskFlow
